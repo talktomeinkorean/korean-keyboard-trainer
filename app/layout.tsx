@@ -74,10 +74,8 @@ export default function RootLayout({
       {process.env.NODE_ENV === "production" && <GoogleTagManager gtmId={GTM_ID} />}
       {/* 레이스 화면이 컬럼 밖으로 배경을 흘려보낸다(100vw) — 가로 스크롤은 막는다 */}
       <body className="min-h-full flex flex-col overflow-x-clip">
-        {/* PC 에서도 모바일과 같은 화면을 보여주기 위해 시안 폭으로 고정한다 */}
-        <div className="mx-auto flex w-full max-w-[var(--app-width)] flex-1 flex-col">
-          {children}
-        </div>
+        {/* 폭 고정은 화면마다 다르다 — app/(narrow)/layout.tsx 참고 */}
+        {children}
       </body>
     </html>
   );
