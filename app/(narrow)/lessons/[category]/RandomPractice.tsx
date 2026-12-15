@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { Lesson } from '@/lib/curriculum/types';
 import { sampleItems } from '@/lib/curriculum/practiceSet';
-import { LessonPlayer } from '@/app/lesson/[id]/LessonPlayer';
+import { LessonPlayer } from '@/app/(narrow)/lesson/[id]/LessonPlayer';
 
 interface Props {
   /** 카테고리의 항목 전체 (getContentPool) */
